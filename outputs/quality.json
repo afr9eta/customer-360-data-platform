@@ -1,0 +1,22 @@
+{
+  "customers": {
+    "source": 62,
+    "accepted": 60,
+    "rejected": 2
+  },
+  "orders": {
+    "source": 243,
+    "accepted": 240,
+    "rejected": 3
+  },
+  "transactions": {
+    "source": 218,
+    "accepted": 216,
+    "rejected": 2
+  },
+  "support": {
+    "source": 81,
+    "accepted": 80,
+    "rejected": 1
+  }
+}

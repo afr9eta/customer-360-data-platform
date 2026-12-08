@@ -1,0 +1,9 @@
+source,line,reason
+customers,62,duplicate primary key
+customers,63,missing field
+orders,242,duplicate primary key
+orders,243,unknown customer_id
+orders,244,negative amount
+transactions,218,duplicate primary key
+transactions,219,unknown order_id
+support,82,duplicate primary key
